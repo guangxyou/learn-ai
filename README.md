@@ -8,7 +8,7 @@ AI 论文、课程和播客的中文精读笔记，在线阅读：<https://xslao
 
 按上线时间从新到旧，和网站首页顺序一致。
 
-- [播客精校稿合集](https://xslaoxu.cn/learn-ai/podcasts/)：13 期 AI 播客的逐段精校文字稿，包括 DeepSeek 论文、注意力机制之争、Kimi 与杨植麟、多模态与世界模型、AI 与数学（邓煜）
+- [播客精校稿合集](https://xslaoxu.cn/learn-ai/podcasts/)：14 期 AI 播客的逐段精校文字稿，包括 DeepSeek 论文、注意力机制之争、Kimi 与杨植麟、多模态与世界模型、AI 与数学（邓煜）、前沿实验室与预训练（沈驿康）
 - [GPT-4 之后：大语言模型的关键技术](https://xslaoxu.cn/learn-ai/after-gpt4/)：2023 年 3 月以来注意力、Mixture-of-Experts、长上下文、后训练、推理模型、工具调用等方面换了哪些做法，每个概念给出机制和出处
 - [Karpathy《Zero to Hero》](https://xslaoxu.cn/learn-ai/zero-to-hero/)：从手写反向传播到复现 GPT-2，播放列表全部 10 集的分节笔记
 - [生成模型二十年](https://xslaoxu.cn/learn-ai/generative-models/)：只讲图像和视频，自回归、变分自编码器、对抗网络、流模型、扩散、流匹配六类做法各自解决了什么问题，卡在哪里，后来怎么合到一起
