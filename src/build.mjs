@@ -272,13 +272,6 @@ async function build() {
   await writeFile(j(DIST, 'search', 'index.html'), renderSearch({ base: BASE, site: SITE, index: `${BASE}/assets/${sxName}` }), 'utf8');
   console.log(`[build] 搜索索引 ${sx.items.length} 块 / ${(Buffer.byteLength(sxJson) / 1048576).toFixed(1)} MB（${sxName}）`);
 
-  const urls = [`${SITE.url}${BASE}/`, ...entries.map((e) => `${SITE.url}${BASE}/${e.id}/`)];
-  await writeFile(j(DIST, 'sitemap.xml'),
-    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`
-    + urls.map((u) => `  <url><loc>${u}</loc></url>`).join('\n') + `\n</urlset>\n`, 'utf8');
-  await writeFile(j(DIST, 'robots.txt'),
-    `User-agent: *\nAllow: /\nSitemap: ${SITE.url}${BASE}/sitemap.xml\n`, 'utf8');
-
   console.log(`[build] dist/ 就绪，BASE_PATH=${BASE || '(空)'}`);
 }
 
